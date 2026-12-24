@@ -1,0 +1,39 @@
+{
+    "Expense": [
+        {
+            "id": "@exp1",
+            "ExpenseName": "lahenga",
+            "ExpenseCategory": "shopping",
+            "ExpenseAmount": 15999.0,
+            "ExpenseDate": "21/03/2027"
+        },
+        {
+            "id": "@exp3",
+            "ExpenseName": "Shoes",
+            "ExpenseCategory": "shopping",
+            "ExpenseAmount": 3599.0,
+            "ExpenseDate": "19/03/2027"
+        },
+        {
+            "id": "@exp4",
+            "ExpenseName": "Coffee",
+            "ExpenseCategory": "drink",
+            "ExpenseAmount": 459.0,
+            "ExpenseDate": "21/03/2027"
+        },
+        {
+            "id": "@exp5",
+            "ExpenseName": "Pizza",
+            "ExpenseCategory": "food",
+            "ExpenseAmount": 95.0,
+            "ExpenseDate": "22/12/2027"
+        },
+        {
+            "id": "EXP-261224-7D28C",
+            "ExpenseName": "Gym membership",
+            "ExpenseCategory": "Membership",
+            "ExpenseAmount": 999.0,
+            "ExpenseDate": "2026-12-25"
+        }
+    ]
+}
